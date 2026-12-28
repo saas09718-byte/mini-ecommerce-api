@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:3000/api/products/1
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Laptop Air",
+      "price": 799,
+      "stock": 5,
+      "category_id": 1
+    }
+order: 4000

@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:3000/api/categories
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Tablets",
+      "description": "Tablet devices"
+    }
+order: 3000
